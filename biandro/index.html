@@ -22,7 +22,7 @@
   .nav nav a:hover{border-color:rgba(0,90,171,.35);background:rgba(0,90,171,.06)}
   .cta-nav{margin-left:8px;background:var(--blue);color:#fff;text-decoration:none;font-weight:700;font-size:14px;padding:9px 18px;border-radius:999px;white-space:nowrap}
   .cta-nav:hover{background:var(--blue-dark)}
-  .hero{position:relative;overflow:hidden;background:#bfe3f2;min-height:min(88vh,720px);display:flex;align-items:center}
+  .hero{position:relative;overflow:hidden;background:#bfe3f2;min-height:100vh;min-height:100svh;display:flex;align-items:center}
   .hero-bg{position:absolute;left:0;right:0;top:-12%;height:124%;background:url('images/hero-biandro.png') right center/cover no-repeat;will-change:transform}
   .hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(238,246,253,.97) 0%,rgba(238,246,253,.94) 34%,rgba(238,246,253,.55) 56%,rgba(238,246,253,0) 75%)}
   .hero-in{position:relative;z-index:2;max-width:1180px;margin:0 auto;padding:76px 24px;width:100%}
@@ -57,12 +57,17 @@
   .shot-frame{overflow:hidden;border-radius:14px;border:1px solid var(--line);box-shadow:0 16px 36px rgba(0,61,117,.16)}
   .shot img{width:100%;display:block;transform:scale(1.15);will-change:transform}
   .lead{font-size:19.5px;line-height:1.75;color:#33475c;max-width:820px}
+  .dua{display:grid;grid-template-columns:1.02fr 1fr;gap:30px;align-items:start}
+  .dua .grid{grid-template-columns:1fr}
+  .shot-side{margin:0;position:sticky;top:96px}
+  .shot-side img{width:100%;display:block;transform:scale(1.15);will-change:transform}
+  .shot-side figcaption{font-size:13.5px;color:var(--muted);margin-top:9px;text-align:center}
   .rv{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s ease}
   .rv.on{opacity:1;transform:none}
   .shot figcaption{font-size:13.5px;color:var(--muted);margin-top:9px;text-align:center}
   footer{max-width:1180px;margin:0 auto;padding:24px;border-top:1px solid var(--line);color:var(--muted);font-size:13.5px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
   footer a{color:var(--blue);text-decoration:none;font-weight:600}
-  @media (max-width:820px){ .grid,.tahap{grid-template-columns:1fr} h1{font-size:33px} .nav nav{display:none} .cta-nav{margin-left:auto} .hero{min-height:0;background-position:74% center} .hero::before{background:linear-gradient(180deg,rgba(238,246,253,.97) 0%,rgba(238,246,253,.9) 58%,rgba(238,246,253,.35) 100%)} .hero-in{padding:52px 24px 210px} }
+  @media (max-width:820px){ .grid,.tahap{grid-template-columns:1fr} h1{font-size:33px} .nav nav{display:none} .cta-nav{margin-left:auto} .dua{grid-template-columns:1fr} .shot-side{position:static} .hero{min-height:100svh;background-position:74% center} .hero::before{background:linear-gradient(180deg,rgba(238,246,253,.97) 0%,rgba(238,246,253,.9) 58%,rgba(238,246,253,.35) 100%)} .hero-in{padding:52px 24px 210px} }
 </style>
 </head>
 <body>
@@ -101,12 +106,18 @@
 
 <section>
   <figure class="shot" style="margin:0">
-    <div class="shot-frame"><img src="images/screenshot-studio.png" alt="Dunia papan Biandro.id dengan robot biandroid dan kubus huruf"></div>
+    <div class="shot-frame plx"><img src="images/screenshot-studio.png" alt="Dunia papan Biandro.id dengan robot biandroid dan kubus huruf"></div>
     <figcaption>Dunia papan Biandro.id: robot biandroid di atas mat hijau, di hadapan deretan kubus huruf namanya, siap menerima misi.</figcaption>
   </figure>
 </section>
 
 <section id="cara-belajar">
+  <div class="dua">
+    <figure class="shot-side">
+      <div class="shot-frame plx"><img src="images/gameplay-1.png" alt="Tampilan permainan Biandro.id: robot biandroid di jalur misi pertama, peta 2D di kanan atas, kartu perintah di kiri, dan trek program di bawah"></div>
+      <figcaption>Misi pertama Biandro.id: robot di awal jalur, karpet tujuan merah di ujungnya, peta 2D mendampingi diorama 3D, dan empat kartu Maju sudah tersusun pada trek program.</figcaption>
+    </figure>
+    <div>
   <h2>Cara belajarnya</h2>
   <p class="sub">Lima kartu perintah, dan semua pelajaran tumbuh dari cara kartu itu berinteraksi dengan medan.</p>
   <div class="kartu">
@@ -120,6 +131,8 @@
     <div class="card"><div class="tag">MEDAN</div><h3>Rintangan yang bermakna</h3><p>Bukan labirin abstrak. Yang menghalangi jalan adalah pohon, pagar, dan rumah, benda yang dikenal anak dari dunia nyata. Pagar merah bisa menutup sisi petak yang dari atas tampak kosong, jadi mata harus membaca, bukan menebak.</p></div>
     <div class="card"><div class="tag">RUTE</div><h3>Selalu ada lebih dari satu jalan</h3><p>Banyak misi bisa diselesaikan lewat beberapa rute dengan jumlah kartu berbeda. Menemukan jalan yang lebih hemat adalah kemenangan tersendiri, persis seperti penjelajah memilih rute saat membaca medan.</p></div>
     <div class="card"><div class="tag">TANPA VONIS</div><h3>Tidak ada nilai, tidak ada salah</h3><p>Mengikuti prinsip Control of Error Montessori, tidak ada vonis BENAR atau SALAH, angka nilai merah, maupun papan peringkat. Kesalahan dibayar oleh waktu dan proses membongkar ulang kartu, bukan oleh nilai. Anak mencoba sampai benar, sesuai mastery learning, dan program yang berhenti di tengah jalan boleh disambung dari titik robot berhenti.</p></div>
+  </div>
+    </div>
   </div>
 </section>
 
@@ -192,7 +205,7 @@
   var hero = document.querySelector('.hero');
   var heroBg = document.querySelector('.hero-bg');
   var heroText = document.querySelector('.hero-text');
-  var shotImg = document.querySelector('.shot img');
+  var plxImgs = document.querySelectorAll('.plx img');
   var ticking = false;
   function update(){
     ticking = false;
@@ -202,13 +215,13 @@
       heroBg.style.transform = 'translateY(' + (y * 0.32) + 'px)';
       if (heroText) heroText.style.transform = 'translateY(' + (y * 0.12) + 'px)';
     }
-    if (shotImg) {
-      var r = shotImg.getBoundingClientRect();
+    plxImgs.forEach(function(img){
+      var r = img.getBoundingClientRect();
       if (r.bottom > 0 && r.top < vh) {
         var p = ((r.top + r.height / 2) - vh / 2) / vh;
-        shotImg.style.transform = 'scale(1.15) translateY(' + (p * -26) + 'px)';
+        img.style.transform = 'scale(1.15) translateY(' + (p * -26) + 'px)';
       }
-    }
+    });
   }
   function onScroll(){ if (!ticking) { ticking = true; requestAnimationFrame(update); } }
   window.addEventListener('scroll', onScroll, {passive:true});

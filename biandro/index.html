@@ -61,7 +61,8 @@
   .dua .grid{grid-template-columns:1fr}
   .shot-side{margin:0;position:sticky;top:96px}
   .shot-side img{width:100%;display:block;transform:scale(1.15);will-change:transform}
-  .shot-side .noplx img{transform:none;will-change:auto}
+  .shot-side .noplx{overflow:visible;border:none;box-shadow:none;border-radius:0}
+  .shot-side .noplx img{transform:none;will-change:auto;height:min(78vh,780px);width:auto;max-width:100%;margin:0 auto;border:1px solid var(--line);border-radius:14px;box-shadow:0 16px 36px rgba(0,61,117,.16)}
   .shot-side figcaption{font-size:13.5px;color:var(--muted);margin-top:9px;text-align:center}
   .rv{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s ease}
   .rv.on{opacity:1;transform:none}

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://routimesid.github.io/sitemap.xml

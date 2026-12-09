@@ -1,0 +1,1 @@
+import{n as e,t}from"./vendor-zustand-3g_7BdAL.js";var n=e()(t(e=>({lastRead:null,setLastRead:t=>e({lastRead:{...t,timestamp:Date.now()}}),clearLastRead:()=>e({lastRead:null})}),{name:`quran-last-read`}));export{n as t};

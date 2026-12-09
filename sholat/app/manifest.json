@@ -6,22 +6,22 @@
   "background_color": "#FAFAF5",
   "display": "standalone",
   "orientation": "portrait",
-  "start_url": "./",
-  "scope": "./",
+  "start_url": "/sholat/app/",
+  "scope": "/sholat/app/",
   "categories": ["lifestyle", "education"],
   "icons": [
     {
-      "src": "icons/icon-192.png",
+      "src": "/sholat/app/icons/icon-192.png",
       "sizes": "192x192",
       "type": "image/png"
     },
     {
-      "src": "icons/icon-512.png",
+      "src": "/sholat/app/icons/icon-512.png",
       "sizes": "512x512",
       "type": "image/png"
     },
     {
-      "src": "icons/icon-maskable-512.png",
+      "src": "/sholat/app/icons/icon-maskable-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"

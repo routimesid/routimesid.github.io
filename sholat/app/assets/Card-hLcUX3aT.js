@@ -1,0 +1,1 @@
+import{y as e}from"./index-DsXIBQzm.js";import{i as t}from"./vendor-query--yS9g0xP.js";var n=t();function r({children:t,className:r,interactive:i,onClick:a}){return i||a?(0,n.jsx)(`button`,{type:`button`,className:e(`card-interactive w-full text-left p-4`,r),onClick:a,children:t}):(0,n.jsx)(`div`,{className:e(`card p-4`,r),children:t})}export{r as t};

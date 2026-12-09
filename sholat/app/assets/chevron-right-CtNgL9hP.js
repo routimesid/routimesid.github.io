@@ -1,0 +1,1 @@
+import{a as e}from"./settings.store-DJW0OZBl.js";var t=e(`chevron-right`,[[`path`,{d:`m9 18 6-6-6-6`,key:`mthhwq`}]]);export{t};

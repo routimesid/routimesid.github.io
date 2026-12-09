@@ -1,0 +1,1 @@
+import{n as e}from"./vendor-query-CyCRhmUK.js";import{n as t}from"./settings.store-DJW0OZBl.js";var n=e();function r({children:e,className:r,interactive:i,onClick:a}){return(0,n.jsx)(i||a?`button`:`div`,{className:t(i||a?`card-interactive w-full text-left`:`card`,`p-4`,r),onClick:a,children:e})}export{r as t};
